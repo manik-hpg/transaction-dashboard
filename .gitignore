@@ -1,0 +1,13 @@
+# Ignore CSV files (keep transaction data private)
+*.csv
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
